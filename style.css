@@ -1,0 +1,60 @@
+body{
+    text-align: center;
+    background-color:#808F85;
+    
+}
+
+
+h1{
+    color: #DCE0D9;
+    margin: 30px;
+}
+
+input{
+    margin-right: 20px;
+    padding: 8px;
+    width: 400px;
+    outline: none;
+    color:black;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+}
+
+button{
+    padding: 15px;
+    margin: 5px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#clearButton ,
+#addButton {
+    background-color:#81C051;
+    color: #12130F;
+}
+
+#deleteButton {
+     background-color:#a21d2d;
+    color: #DCE0D9;
+    font-size: 12px;
+    margin-left: 10px;
+}
+
+
+ul {
+    margin-top: 20px;
+    list-style-position: inside; 
+}
+
+li {
+    margin: 5px;
+    padding: 10px;
+    font-size: 16px;
+    color:black;
+}
+
+
+
